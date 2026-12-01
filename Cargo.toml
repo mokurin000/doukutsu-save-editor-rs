@@ -9,7 +9,7 @@ license = "MIT"
 [dependencies]
 egui = { version = "0.34.3" }
 cavestory-save-lib = "2.9.2"
-rfd = "0.17.2"
+rfd = "0.18.0"
 tap = "1.0.1"
 winit = "0.30.12"
 kanal = "0.1.1"
